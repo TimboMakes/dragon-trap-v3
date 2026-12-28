@@ -11,3 +11,6 @@ data/*.db
 data/*.db-*
 playwright-report/
 test-results/
+
+# Large README loop GIF (use readme-loop.mp4 instead)
+docs/media/*.gif
